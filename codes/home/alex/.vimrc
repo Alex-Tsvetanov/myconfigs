@@ -1,6 +1,3 @@
-call pathogen#infect()
-call pathogen#helptags()
-
 set autochdir
 
 set runtimepath+=/usr/local/bundle/badwolf
@@ -89,14 +86,6 @@ nmap <C-H> <C-W>h
 
 set langmap=чявертъуиопшщасдфгхйклзьцжбнмЧЯВЕРТЪУИОПШЩАСДФГХЙКЛЗѝЦЖБНМ;`qwertyuiop[]asdfghjklzxcvbnm~QWERTYUIOP{}ASDFGHJKLZXCVBNM
 
-highlight SyntasticErrorLine guibg=#2f0000
-let g:syntastic_always_populate_loc_list = 1
-let g:syntastic_auto_loc_list = 0
-let g:syntastic_check_on_open = 1
-let g:syntastic_check_on_wq = 0
-let g:syntastic_c_compiler_options = '-std=gnu11 -Wall -lglut -lGLU -lGL -lXmu -lXext -lXi -lX11 -lm -lgmpxx -lgmp -fopenmp'
-let g:syntastic_cpp_compiler_options = '-std=gnu++14 -Wall -lglut -lGLU -lGL -lXmu -lXext -lXi -lX11 -lm -lgmpxx -lgmp -fopenmp'
-
 if &term =~? 'xterm'
 	set t_ut=
 	set t_Co=256
@@ -136,9 +125,20 @@ highlight NonText ctermbg=NONE
 highlight Special ctermbg=NONE
 highlight Cursor ctermbg=NONE
 
+call pathogen#infect()
+call pathogen#helptags()
+
 let g:clang_complete_auto = 1
 let g:clang_auto_select = 1
 let g:clang_hl_errors = 1
 let g:clang_snippets = 1
 let g:acp_behaviorHtmlOmniLength=100000000
+
+"highlight SyntasticErrorLine guibg=#2f0000
+"let g:syntastic_always_populate_loc_list = 1
+"let g:syntastic_auto_loc_list = 0
+"let g:syntastic_check_on_open = 1
+"let g:syntastic_check_on_wq = 0
+"let g:syntastic_c_compiler_options = '-std=gnu11 -Wall -lglut -lGLU -lGL -lXmu -lXext -lXi -lX11 -lm -lgmpxx -lgmp -fopenmp'
+"let g:syntastic_cpp_compiler_options = '-std=gnu++14 -Wall -lglut -lGLU -lGL -lXmu -lXext -lXi -lX11 -lm -lgmpxx -lgmp -fopenmp'
 
